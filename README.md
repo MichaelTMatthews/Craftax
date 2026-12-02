@@ -132,6 +132,7 @@ Note that all scores from outside the original Craftax paper are reported and ha
 |:----------|---------------:|:-----------------------------------------------------------------------------------------------:|:---------------------------------------:|
 | Simulus  |       6.6 |       [Simulus](https://github.com/leor-c/Simulus)                                                    | [Simulus](https://arxiv.org/abs/2502.11537) |
 | Efficient MBRL   |            5.4 | - | [Efficient MBRL](https://arxiv.org/abs/2502.01591) |
+| HABIS (pixels) |            4.5 | - | [HABIS](https://doi.org/10.5281/zenodo.24758600) |
 | PPO-RNN   |            2.3 | [Craftax_Baselines](https://github.com/MichaelTMatthews/Craftax_Baselines/blob/main/ppo_rnn.py) | [PPO](https://arxiv.org/abs/1707.06347) |
 | RND       |            2.2 | [Craftax_Baselines](https://github.com/MichaelTMatthews/Craftax_Baselines/blob/main/ppo_rnd.py) | [RND](https://arxiv.org/abs/1810.12894) |
 | PPO       |            2.2 |   [Craftax_Baselines](https://github.com/MichaelTMatthews/Craftax_Baselines/blob/main/ppo.py)   | [PPO](https://arxiv.org/abs/1707.06347) |
