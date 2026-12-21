@@ -117,6 +117,7 @@ Note that all scores from outside the original Craftax paper are reported and ha
 ## Craftax-1B
 | Algorithm | Reward (% max) |                                              Code                                               |                  Paper                  |
 |:----------|---------------:|:-----------------------------------------------------------------------------------------------:|:---------------------------------------:|
+| PPO-LSTM + E3B |      21.2 | [craftax-1b-ppo-lstm-e3b](https://github.com/ilyakam/craftax-1b-ppo-lstm-e3b)                   | [E3B](https://arxiv.org/abs/2210.05805) |
 | PPO-LSTM  |           19.5 | [modrax](https://github.com/marcojira/modrax)                                                   | [wandb](https://api.wandb.ai/links/gauthier-gidel/qemj9p01)| 
 | PPO-GTrXL |           18.3 | [TransformerXL_PPO_JAX](https://github.com/Reytuag/transformerXL_PPO_JAX)                       | [GTrXL](https://arxiv.org/abs/1910.06764)| 
 | PQN-RNN   |           16.0 | [purejaxql](https://github.com/mttga/purejaxql/) | [PQN](https://arxiv.org/abs/2407.04811) |
