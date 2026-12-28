@@ -1,0 +1,37 @@
+env_name: Craftax-Symbolic-v1
+seed: 0
+
+num_envs: 2048
+num_steps: 128
+total_timesteps: 1000000000
+optimistic_reset_ratio: 16
+
+lr: 2.0e-4
+anneal_lr: true
+gamma: 0.99
+gae_lambda: 0.8
+update_epochs: 4
+num_minibatches: 8
+clip_eps: 0.2
+ent_coef: 0.01
+vf_coef: 0.5
+max_grad_norm: 1.0
+
+layer_size: 512
+ssm_state_size: 256
+
+goal_interval: 32
+goal_bonus: 0.5
+manager_vf_coef: 0.5
+manager_ent_coef: 0.02
+
+archive_size: 256
+archive_reset_prob: 0.30
+archive_min_health: 5.0
+archive_level_weight: 25.0
+
+eval_episodes: 64
+eval_max_steps: 10000
+eval_every_updates: 200
+save_dir: runs/autodl_1b
+save_policy: true

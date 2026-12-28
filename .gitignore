@@ -2,6 +2,7 @@ tmp/
 wandb/
 res/
 runs/
+logs/
 
 play_data
 
